@@ -1,35 +1,26 @@
 # Olá, eu sou o Fernando 👋
 
-Estudante de **Engenharia de Software na PUCRS**, com interesse em **análise de sistemas, requisitos, modelagem e qualidade de software (testes e V&V)**.
+Estudo **Engenharia de Software na PUCRS** e busco uma oportunidade em **Análise de Sistemas**, com interesse em requisitos, homologação e testes de software.
 
-Trabalho como Assistente de Abastecimento na Youcom (Grupo Renner).
+Trabalho como Assistente de Abastecimento na Youcom (Grupo Renner). Uso o Oracle Retail nas rotinas de abastecimento e SQL no Databricks para conferir dados operacionais e investigar divergências.
 
-## O que já fiz na faculdade
+## Projetos acadêmicos
 
-- Escrever e automatizar casos de teste em três níveis (unitário, integração e sistema)
-- Comparar técnicas de teste com experimentos de mutação
-- Modelar sistemas com diagrama de classes e máquina de estados
-- Medir e analisar o desempenho de versões concorrentes de um algoritmo
+| Projeto | Minha contribuição |
+| --- | --- |
+| [Otimização de Rotas Aéreas](https://github.com/fernandoEK/Otimizacao-rotas-aereas) | Implementei a busca com Dijkstra em Java para encontrar o itinerário que chega mais cedo, respeitando os tempos mínimos de conexão. Projeto em equipe. |
+| [Testes do OrangeHRM](https://github.com/fernandoEK/testes-orangehrm-licencas) | Documentei e automatizei testes unitários, de integração e de sistema para o fluxo de licenças. Projeto individual. |
+| [fraction-lab](https://github.com/theeduardohoffmann/fraction-lab) | Configurei o Randoop, rodei experimentos de mutação e documentei os resultados. Projeto em equipe. |
 
-## Projetos em destaque
+Outros projetos: [Estufa Inteligente em Java](https://github.com/fernandoEK/estufa-inteligente), [Jantar dos Filósofos em Go](https://github.com/fernandoEK/jantar-dos-filosofos-go) e [Questionário em C](https://github.com/fernandoEK/sistema-questionario-c).
 
-| Projeto | Do que se trata | Foco |
-|---|---|---|
-| [Testes do OrangeHRM](https://github.com/fernandoEK/testes-orangehrm-licencas) | Testes automatizados do fluxo de licenças de um sistema de RH de código aberto | QA, testes em 3 níveis, Selenium |
-| [fraction-lab](https://github.com/theeduardohoffmann/fraction-lab) | Comparação de técnicas de teste (Randoop x testes baseados em propriedades) com análise de mutações | V&V, pesquisa experimental |
-| [Otimização de Rotas Aéreas](https://github.com/fernandoEK/Otimizacao-rotas-aereas) | Modelagem da malha aérea brasileira como grafo e busca da melhor rota | Modelagem, dados, algoritmos |
-| [Jantar dos Filósofos em Go](https://github.com/fernandoEK/trabalho01_FPPD) | Quatro versões de um problema clássico de concorrência, do deadlock à solução | Concorrência, análise de desempenho |
-| [Estufa Inteligente](https://github.com/fernandoEK/estufa-inteligente) | Sistema de monitoramento de estufa com sensores e acionamento automático | Modelagem orientada a objetos |
-| [Questionário em C](https://github.com/fernandoEK/sistema-questionario-c) | Aplicação de terminal que monta, aplica e corrige questionários | Organização modular, arquivos |
+## Ferramentas que uso
 
-## Tecnologias e ferramentas
-
-- **Linguagens:** Java, Go, C, PHP (testes)
-- **Testes:** JUnit, Selenium, PHPUnit, Randoop
-- **Ferramentas:** Maven, Git e GitHub, MySQL
-- **Modelagem:** UML (Astah), Mermaid
+- **No trabalho:** Oracle Retail, SQL e Databricks.
+- **Na faculdade:** Java, Go, C, PHP para testes, JUnit, Selenium, PHPUnit, Randoop, MySQL, Git e Maven.
+- **Modelagem:** UML (Astah) e Mermaid.
 
 ## Contato
 
-- LinkedIn: [fernando-engelmann-kunst](https://www.linkedin.com/in/fernando-engelmann-kunst/)
+- [LinkedIn](https://www.linkedin.com/in/fernando-engelmann-kunst/)
 - E-mail: fernandoekunst@gmail.com
