@@ -1,6 +1,6 @@
 # Olá, eu sou o Fernando 👋
 
-Estudo **Engenharia de Software na PUCRS** e busco uma oportunidade em **Análise de Sistemas**, com interesse em requisitos, homologação e testes de software.
+Sou estudante de Engenharia de Software na PUCRS e me interesso por sistemas, dados e qualidade de software.
 
 Trabalho como Assistente de Abastecimento na Youcom (Grupo Renner). Uso o Oracle Retail nas rotinas de abastecimento e SQL no Databricks para conferir dados operacionais e investigar divergências.
 
